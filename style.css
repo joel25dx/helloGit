@@ -1,0 +1,14 @@
+body {
+    background-color: midnightblue ;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+main {
+    margin: auto;
+    padding: 20px;
+    border: 1px solid white;
+    width: 300px;
+    background-color: black;
+    text-align: center;
+}
